@@ -1,0 +1,2065 @@
+{
+  "company": {
+    "site": "https://nakarjun.com/",
+    "name_variants": [
+      "Nakarjun & Co.",
+      "Nagarjun & Co.",
+      "Nakarjun and Co"
+    ],
+    "lead": "Er. U.T.S. Nagarjun, M.Tech., F.I.V., A.M.I.E.",
+    "phone": "+91 99401 17579",
+    "header_email": "admin@nakarjun.com",
+    "contact_email": "md@nakarjun.com",
+    "office_hours": "08:00 am - 06:00 pm",
+    "written_address": "4/190-A, Dhali Road, Near Union Bank of India, Bodipatti, Udumalpet – 642 154, Tiruppur District, Tamil Nadu.",
+    "map_query": "2/95 A, Dhali Rd, Bodipatti, Udumalaipettai, Tamil Nadu 642154",
+    "map_embed": "https://maps.google.com/maps?q=2%2F95%20A%2C%20Dhali%20Rd%2C%20Bodipatti%2C%20Udumalaipettai%2C%20Tamil%20Nadu%20642154&t=m&z=9&output=embed&iwloc=near",
+    "contact_page": "https://nakarjun.com/contact-us/",
+    "form_fields": [
+      {
+        "label": "Your name",
+        "required": true,
+        "max_length": 400
+      },
+      {
+        "label": "Your email",
+        "required": true,
+        "max_length": 400
+      },
+      {
+        "label": "Subject",
+        "required": true,
+        "max_length": 400
+      },
+      {
+        "label": "Your message (optional)",
+        "required": false,
+        "max_length": 2000
+      }
+    ],
+    "logo": "source/media/ChatGPT-Image-Aug-27-2026-12_55_06-AM-1.jpg",
+    "site_claims": {
+      "home": [
+        "99% Success Rate"
+      ],
+      "about-us": [
+        "15+ Years Of Experience",
+        "500+ Projects Completed",
+        "1000+ Happy Clients",
+        "10+ Engineering Services"
+      ]
+    },
+    "home_headline": "BUILD YOUR DREAM. GET IT APPROVED.",
+    "descriptions": [
+      "Nagarjun & Co. is a professional engineering and consultancy firm based in Udumalpet, Tiruppur District, Tamil Nadu, providing comprehensive solutions in building plan approval, architectural design, structural design, property valuation, land and layout approvals, stability certification, and civil construction. Led by Er. U.T.S. Nagarjun, M.Tech., F.I.V., A.M.I.E., our firm combines technical knowledge, professional experience, and a practical understanding of approval and engineering requirements. We work with property owners, builders, businesses, institutions, and organisations to provide dependable technical support throughout the project journey.",
+      "Nakarjun & Co. is a professional engineering and consultancy firm offering building plan approval, structural design, property valuation and engineering consultancy services. Led by Er. U.T.S. Nagarjun, M.Tech., F.I.V., A.M.I.E., the firm combines technical expertise with practical experience to support clients throughout their building and property-related requirements. Our approach is simple — understand the project, prepare the right technical documentation, and provide professional guidance through the approval process. From residential buildings to commercial, institutional and public buildings, Nakarjun & Co. provides solutions focused on technical accuracy, regulatory compliance and dependable professional service.",
+      "Nagarjun & Co. delivers professional engineering and consultancy services with a focus on accuracy, efficiency, and client satisfaction. From building plan approval and architectural design to structural engineering, valuation, and construction support, we provide practical solutions backed by technical expertise and professional integrity."
+    ],
+    "mission_vision_goals": [
+      "Our Company Mission",
+      "To provide accurate, practical, and reliable engineering solutions that help our clients plan, approve, design, and build with confidence. We are committed to delivering professional services with integrity, technical precision, and timely support.",
+      "Our Company Vision",
+      "To become a trusted and respected engineering consultancy known for technical excellence, innovative solutions, and professional service across Tamil Nadu.",
+      "Our Company Goal",
+      "Deliver Excellence — Maintain high standards in every project we undertake.",
+      "Build Trust — Create lasting relationships through transparency and integrity.",
+      "Grow Responsibly — Expand our expertise and services while maintaining quality.",
+      "Create Value — Provide practical, cost-effective, and technically sound solutions for every client."
+    ],
+    "testimonials": [
+      {
+        "name": "Karthika",
+        "client": "Residential Client",
+        "text": "Nakarjun & Co. provided excellent guidance throughout our building plan approval process. Their technical expertise, clear communication, and professional approach made the entire process much easier for us.",
+        "stars": 5
+      },
+      {
+        "name": "Arun Deepak",
+        "client": "Commercial Client",
+        "text": "We were impressed with their attention to detail and timely support. From the initial design to the structural requirements, the team handled everything professionally and gave us confidence at every stage.",
+        "stars": 5
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Building Plan Approval",
+      "url": "https://nakarjun.com/building-plan-approval/",
+      "summary": "Complete assistance with building plan preparation, documentation, submission, and approval.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_08_40-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Building Plan Approval"
+        },
+        {
+          "tag": "h3",
+          "text": "Plan Right. Build Right. Get Approved."
+        },
+        {
+          "tag": "p",
+          "text": "A well-prepared building plan is the foundation of a successful construction project. Nagarjun & Co. provides professional building plan approval services, helping property owners, builders, and organisations navigate the technical and documentation requirements involved in obtaining the necessary permissions."
+        },
+        {
+          "tag": "p",
+          "text": "From initial site assessment and plan preparation to documentation, submission, revisions, and approval coordination, we provide end-to-end technical support to make the process more organised and efficient."
+        },
+        {
+          "tag": "h2",
+          "text": "What Is Building Plan Approval?"
+        },
+        {
+          "tag": "p",
+          "text": "Building plan approval is the process of obtaining permission from the applicable local planning and building authorities before commencing construction or development."
+        },
+        {
+          "tag": "p",
+          "text": "The approval process generally considers factors such as:"
+        },
+        {
+          "tag": "li",
+          "text": "Site dimensions and ownership details"
+        },
+        {
+          "tag": "li",
+          "text": "Land-use and zoning requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Building setbacks"
+        },
+        {
+          "tag": "li",
+          "text": "Floor area and permissible development"
+        },
+        {
+          "tag": "li",
+          "text": "Building height and coverage"
+        },
+        {
+          "tag": "li",
+          "text": "Parking and access provisions"
+        },
+        {
+          "tag": "li",
+          "text": "Structural and safety requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Applicable planning and building regulations"
+        },
+        {
+          "tag": "p",
+          "text": "Requirements can vary depending on the location, type, size, and proposed use of the property. Our team helps you understand the applicable requirements for your project."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Building Plan Approval Services"
+        },
+        {
+          "tag": "h4",
+          "text": "01. Site & Requirement Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "We review your site details and understand your construction requirements before beginning the planning process."
+        },
+        {
+          "tag": "h4",
+          "text": "02. Architectural Plan Preparation"
+        },
+        {
+          "tag": "p",
+          "text": "Our team prepares practical building plans based on the site, client requirements, and applicable planning regulations."
+        },
+        {
+          "tag": "h4",
+          "text": "03. Technical Documentation"
+        },
+        {
+          "tag": "p",
+          "text": "We assist in preparing the drawings and supporting technical documents required for the approval process."
+        },
+        {
+          "tag": "h4",
+          "text": "04. Approval Submission Support"
+        },
+        {
+          "tag": "p",
+          "text": "We assist with the submission process and provide professional coordination for the technical requirements."
+        },
+        {
+          "tag": "h4",
+          "text": "05. Revision & Compliance Support"
+        },
+        {
+          "tag": "p",
+          "text": "If modifications or additional information are required, we assist with the necessary revisions and technical documentation."
+        },
+        {
+          "tag": "h4",
+          "text": "06. Approval Coordination"
+        },
+        {
+          "tag": "p",
+          "text": "We provide continued professional support through the relevant stages of the approval process."
+        },
+        {
+          "tag": "h3",
+          "text": "Types of Projects We Support"
+        },
+        {
+          "tag": "li",
+          "text": "Residential Buildings — Individual houses, villas, apartments, and residential developments."
+        },
+        {
+          "tag": "li",
+          "text": "Commercial Buildings — Shops, offices, showrooms, and other commercial developments."
+        },
+        {
+          "tag": "li",
+          "text": "Industrial Buildings — Factories, warehouses, workshops, and industrial facilities."
+        },
+        {
+          "tag": "li",
+          "text": "Institutional Buildings — Schools, educational facilities, offices, and other institutional projects."
+        },
+        {
+          "tag": "li",
+          "text": "Other Developments — Projects requiring professional planning, technical drawings, and approval support."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Choose Nagarjun & Co.?"
+        },
+        {
+          "tag": "h4",
+          "text": "Technical Expertise"
+        },
+        {
+          "tag": "p",
+          "text": "Our engineering knowledge helps ensure that your plans are prepared with attention to technical requirements."
+        },
+        {
+          "tag": "h4",
+          "text": "Complete Support"
+        },
+        {
+          "tag": "p",
+          "text": "We bring planning, documentation, engineering, and approval assistance together under one professional service."
+        },
+        {
+          "tag": "h4",
+          "text": "Accurate Documentation"
+        },
+        {
+          "tag": "p",
+          "text": "Proper drawings and documentation can help reduce avoidable revisions during the approval process."
+        },
+        {
+          "tag": "h4",
+          "text": "Clear Guidance"
+        },
+        {
+          "tag": "p",
+          "text": "We explain the technical requirements and guide you through the stages relevant to your project."
+        },
+        {
+          "tag": "h4",
+          "text": "Professional Approach"
+        },
+        {
+          "tag": "p",
+          "text": "We focus on accuracy, compliance, timely communication, and dependable client support."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Process"
+        },
+        {
+          "tag": "p",
+          "text": "01 — Consultation — Understand your requirements and project objectives."
+        },
+        {
+          "tag": "p",
+          "text": "02 — Site Assessment — Review available site and property details."
+        },
+        {
+          "tag": "p",
+          "text": "03 — Planning & Design — Prepare the required architectural and technical drawings."
+        },
+        {
+          "tag": "p",
+          "text": "04 — Documentation — Compile the necessary supporting documents."
+        },
+        {
+          "tag": "p",
+          "text": "05 — Submission — Assist with submission to the applicable authority."
+        },
+        {
+          "tag": "p",
+          "text": "06 — Approval Support — Handle technical clarifications, revisions, and follow-up requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Proper Approval Matters"
+        },
+        {
+          "tag": "p",
+          "text": "Starting a construction project with properly prepared and approved plans helps establish a clear framework for development. It can also help avoid issues arising from non-compliance with applicable planning and building requirements."
+        },
+        {
+          "tag": "p",
+          "text": "Before you build, make sure you plan and approve it correctly."
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h5",
+          "text": "How long does building plan approval take?"
+        },
+        {
+          "tag": "p",
+          "text": "The timeline depends on the project, location, authority, documentation, and whether any revisions or additional requirements arise."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you handle residential and commercial projects?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide professional support for a range of residential, commercial, institutional, and other building projects."
+        },
+        {
+          "tag": "h5",
+          "text": "Can you help if my plan requires modifications?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We can review the technical requirements and assist with appropriate revisions to the drawings and documentation."
+        },
+        {
+          "tag": "h5",
+          "text": "Do I need structural drawings?"
+        },
+        {
+          "tag": "p",
+          "text": "Structural requirements depend on the nature and scale of the project. Where applicable, our structural design team can prepare the required structural drawings and technical details."
+        },
+        {
+          "tag": "h5",
+          "text": "Can you assist with DTCP / LPA-related approvals?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide professional support for applicable planning and layout approval requirements."
+        },
+        {
+          "tag": "h4",
+          "text": "Planning to Build?"
+        },
+        {
+          "tag": "h5",
+          "text": "Let the Right Professionals Handle Your Plan."
+        },
+        {
+          "tag": "p",
+          "text": "Nagarjun & Co. — Valuers • Consultants • Engineers"
+        },
+        {
+          "tag": "p",
+          "text": "Building Plan Approval | Architectural Design | Structural Design | Engineering Consultancy"
+        },
+        {
+          "tag": "p",
+          "text": "Plan Right. Design Smart. Build Strong."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How long does building plan approval take?",
+          "answer": "The timeline depends on the project, location, authority, documentation, and whether any revisions or additional requirements arise."
+        },
+        {
+          "question": "Do you handle residential and commercial projects?",
+          "answer": "Yes. We provide professional support for a range of residential, commercial, institutional, and other building projects."
+        },
+        {
+          "question": "Can you help if my plan requires modifications?",
+          "answer": "Yes. We can review the technical requirements and assist with appropriate revisions to the drawings and documentation."
+        },
+        {
+          "question": "Do I need structural drawings?",
+          "answer": "Structural requirements depend on the nature and scale of the project. Where applicable, our structural design team can prepare the required structural drawings and technical details."
+        },
+        {
+          "question": "Can you assist with DTCP / LPA-related approvals?",
+          "answer": "Yes. We provide professional support for applicable planning and layout approval requirements."
+        }
+      ]
+    },
+    {
+      "name": "Architectural Design",
+      "url": "https://nakarjun.com/architectural-design/",
+      "summary": "Thoughtful and functional designs that bring your building ideas to life.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_17_03-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Architectural Design"
+        },
+        {
+          "tag": "h4",
+          "text": "Designing Spaces That Reflect Your Vision"
+        },
+        {
+          "tag": "p",
+          "text": "At Nagarjun & Co., we create architectural designs that bring together functionality, aesthetics, comfort, and practicality. We understand your requirements, study the site, and develop thoughtful designs that make the best use of available space while considering applicable planning and building requirements."
+        },
+        {
+          "tag": "p",
+          "text": "From individual homes to commercial and institutional buildings, our architectural design services focus on creating spaces that are purposeful, efficient, and built for the future."
+        },
+        {
+          "tag": "h4",
+          "text": "Our Architectural Design Services"
+        },
+        {
+          "tag": "p",
+          "text": "Concept & Planning — Developing the initial design concept based on your vision, lifestyle, site, and project requirements."
+        },
+        {
+          "tag": "p",
+          "text": "2D Floor Plans — Detailed and practical floor plans designed for efficient space utilisation and comfortable movement."
+        },
+        {
+          "tag": "p",
+          "text": "3D Elevation Design — Contemporary exterior elevations that give your building a distinctive and attractive appearance."
+        },
+        {
+          "tag": "p",
+          "text": "Space Planning — Thoughtful arrangement of rooms, circulation, openings, parking, and other spaces for better functionality."
+        },
+        {
+          "tag": "p",
+          "text": "Working Drawings — Detailed architectural drawings that provide the necessary information for construction and coordination."
+        },
+        {
+          "tag": "p",
+          "text": "Design Coordination — Coordinating architectural requirements with structural design and approval requirements for a smoother project workflow."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Design Approach"
+        },
+        {
+          "tag": "h4",
+          "text": "Understand"
+        },
+        {
+          "tag": "p",
+          "text": "We begin by understanding your requirements, preferences, budget, site conditions, and intended use."
+        },
+        {
+          "tag": "h4",
+          "text": "Design"
+        },
+        {
+          "tag": "p",
+          "text": "We transform your requirements into practical architectural concepts and detailed plans."
+        },
+        {
+          "tag": "h4",
+          "text": "Refine"
+        },
+        {
+          "tag": "p",
+          "text": "The design is reviewed and refined to achieve the right balance of aesthetics, functionality, and practicality."
+        },
+        {
+          "tag": "h4",
+          "text": "Deliver"
+        },
+        {
+          "tag": "p",
+          "text": "Final drawings and technical details are prepared to support the next stages of approval and construction."
+        },
+        {
+          "tag": "h3",
+          "text": "Designs for Every Requirement"
+        },
+        {
+          "tag": "li",
+          "text": "Individual Residences"
+        },
+        {
+          "tag": "li",
+          "text": "Villas"
+        },
+        {
+          "tag": "li",
+          "text": "Apartments"
+        },
+        {
+          "tag": "li",
+          "text": "Commercial Buildings"
+        },
+        {
+          "tag": "li",
+          "text": "Office Spaces"
+        },
+        {
+          "tag": "li",
+          "text": "Industrial Buildings"
+        },
+        {
+          "tag": "li",
+          "text": "Educational & Institutional Buildings"
+        },
+        {
+          "tag": "h3",
+          "text": "Why Choose Nagarjun & Co.?"
+        },
+        {
+          "tag": "li",
+          "text": "Functional Design — Every space is planned with purpose and usability in mind."
+        },
+        {
+          "tag": "li",
+          "text": "Creative Solutions — We combine modern design ideas with practical construction considerations."
+        },
+        {
+          "tag": "li",
+          "text": "Technical Integration — Architectural planning is coordinated with structural and engineering requirements."
+        },
+        {
+          "tag": "li",
+          "text": "Client-Focused Approach — Your needs and vision remain at the centre of the design process."
+        },
+        {
+          "tag": "h3",
+          "text": "Your Vision. Our Design."
+        },
+        {
+          "tag": "li",
+          "text": "Let us transform your ideas into a thoughtfully planned space that is ready to move from concept to construction."
+        },
+        {
+          "tag": "li",
+          "text": "Architectural Design | Building Plan Approval | Structural Design | Engineering Consultancy"
+        }
+      ],
+      "faqs": []
+    },
+    {
+      "name": "Structural Design",
+      "url": "https://nakarjun.com/structural-design/",
+      "summary": "Safe, strong, and efficient structural designs prepared with engineering precision.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_21_25-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Structural Design"
+        },
+        {
+          "tag": "h3",
+          "text": "Strong Foundations. Smarter Structures. Safer Buildings."
+        },
+        {
+          "tag": "p",
+          "text": "A successful building starts with a structure that is safe, stable, efficient, and carefully engineered. At Nagarjun & Co., we provide professional structural design solutions for residential, commercial, industrial, and institutional projects."
+        },
+        {
+          "tag": "p",
+          "text": "Our structural design approach combines engineering principles, practical construction requirements, and efficient material usage to create structures designed for strength, stability, durability, and long-term performance."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Structural Design Services"
+        },
+        {
+          "tag": "h4",
+          "text": "Structural Analysis"
+        },
+        {
+          "tag": "p",
+          "text": "We analyse the proposed building structure and assess the requirements for columns, beams, slabs, foundations, and other structural elements."
+        },
+        {
+          "tag": "h4",
+          "text": "Structural Design & Drawings"
+        },
+        {
+          "tag": "p",
+          "text": "We prepare detailed structural drawings and technical specifications to support safe and systematic construction."
+        },
+        {
+          "tag": "h4",
+          "text": "RCC Structural Design"
+        },
+        {
+          "tag": "p",
+          "text": "Design solutions for reinforced concrete structures, including columns, beams, slabs, staircases, and foundations."
+        },
+        {
+          "tag": "h4",
+          "text": "Foundation Design"
+        },
+        {
+          "tag": "p",
+          "text": "We develop appropriate foundation solutions based on available site and soil information, structural requirements, and project conditions."
+        },
+        {
+          "tag": "h4",
+          "text": "Structural Detailing"
+        },
+        {
+          "tag": "p",
+          "text": "Detailed reinforcement and structural drawings help contractors understand the required construction methodology and structural elements."
+        },
+        {
+          "tag": "h4",
+          "text": "Existing Building Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "We provide professional technical assessment and structural guidance for existing buildings where applicable."
+        },
+        {
+          "tag": "h2",
+          "text": "Our Structural Design Process"
+        },
+        {
+          "tag": "h3",
+          "text": "01. Project Understanding"
+        },
+        {
+          "tag": "p",
+          "text": "We study the building requirements, architectural plans, site information, and project objectives."
+        },
+        {
+          "tag": "h3",
+          "text": "02. Structural Planning"
+        },
+        {
+          "tag": "p",
+          "text": "The structural system is planned considering the building configuration, loads, materials, and construction requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "03. Structural Analysis"
+        },
+        {
+          "tag": "p",
+          "text": "Structural elements are analysed to determine appropriate sizes, capacities, and design requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "04. Detailed Design"
+        },
+        {
+          "tag": "p",
+          "text": "Columns, beams, slabs, foundations, staircases, and other structural components are designed accordingly."
+        },
+        {
+          "tag": "h3",
+          "text": "05. Drawing & Detailing"
+        },
+        {
+          "tag": "p",
+          "text": "Detailed structural drawings and reinforcement details are prepared for construction coordination."
+        },
+        {
+          "tag": "h3",
+          "text": "06. Technical Support"
+        },
+        {
+          "tag": "p",
+          "text": "We provide technical clarification and coordination support during the relevant stages of the project."
+        },
+        {
+          "tag": "h4",
+          "text": "Structural Elements We Design"
+        },
+        {
+          "tag": "li",
+          "text": "Foundations — Designed to safely transfer building loads to the supporting ground."
+        },
+        {
+          "tag": "li",
+          "text": "Columns — Engineered vertical elements designed to carry structural loads safely."
+        },
+        {
+          "tag": "li",
+          "text": "Beams — Designed to transfer loads efficiently between slabs, walls, and columns."
+        },
+        {
+          "tag": "li",
+          "text": "Slabs — Structural floor and roof systems designed according to the building requirements."
+        },
+        {
+          "tag": "li",
+          "text": "Staircases — Safe and structurally integrated staircase solutions."
+        },
+        {
+          "tag": "li",
+          "text": "Other Structural Components — Structural design and detailing based on the specific requirements of the project."
+        },
+        {
+          "tag": "h2",
+          "text": "Projects We Support"
+        },
+        {
+          "tag": "li",
+          "text": "Residential"
+        },
+        {
+          "tag": "li",
+          "text": "Individual houses, villas, apartments, and residential developments."
+        },
+        {
+          "tag": "li",
+          "text": "Commercial"
+        },
+        {
+          "tag": "li",
+          "text": "Shops, offices, showrooms, commercial complexes, and other business premises."
+        },
+        {
+          "tag": "li",
+          "text": "Industrial"
+        },
+        {
+          "tag": "li",
+          "text": "Factories, warehouses, workshops, and industrial buildings."
+        },
+        {
+          "tag": "li",
+          "text": "Institutional"
+        },
+        {
+          "tag": "li",
+          "text": "Schools, colleges, offices, healthcare facilities, and other institutional structures."
+        },
+        {
+          "tag": "h2",
+          "text": "Why Structural Design Matters"
+        },
+        {
+          "tag": "p",
+          "text": "A building’s appearance is only one part of good construction. The underlying structural system determines how effectively the building responds to gravity loads, occupancy loads, environmental effects, and other design considerations."
+        },
+        {
+          "tag": "p",
+          "text": "Professional structural design helps achieve:"
+        },
+        {
+          "tag": "p",
+          "text": "Safety — A properly designed structural system provides appropriate strength and stability."
+        },
+        {
+          "tag": "p",
+          "text": "Durability — Good structural planning contributes to the long-term performance of the building."
+        },
+        {
+          "tag": "p",
+          "text": "Material Efficiency — Engineering analysis helps avoid unnecessary structural elements and inefficient material usage."
+        },
+        {
+          "tag": "p",
+          "text": "Construction Clarity — Detailed drawings provide contractors with clear technical information for execution."
+        },
+        {
+          "tag": "p",
+          "text": "Better Coordination — Structural drawings can be coordinated with architectural plans and other building requirements."
+        },
+        {
+          "tag": "h2",
+          "text": "Our Approach"
+        },
+        {
+          "tag": "p",
+          "text": "At Nagarjun & Co., we believe structural engineering should balance safety, functionality, economy, and constructability."
+        },
+        {
+          "tag": "p",
+          "text": "We work closely with architectural requirements to develop structural solutions that are practical for construction while maintaining the necessary engineering standards and applicable requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Commitment"
+        },
+        {
+          "tag": "p",
+          "text": "Precision in Design. Strength for Generations."
+        },
+        {
+          "tag": "p",
+          "text": "We aim to provide structural solutions that give our clients and construction teams the technical confidence they need at every stage of the project."
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h5",
+          "text": "Why is structural design necessary?"
+        },
+        {
+          "tag": "p",
+          "text": "Structural design determines how the building will safely carry and transfer its various loads through its structural elements and foundation system."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you provide structural drawings?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide detailed structural drawings and reinforcement detailing according to the requirements of the project."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you work with residential projects?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Our services cover individual houses, villas, apartments, and other residential developments."
+        },
+        {
+          "tag": "h5",
+          "text": "Can architectural and structural designs be coordinated?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Coordination between architectural and structural requirements is an important part of developing a practical building design."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you provide foundation design?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes, foundation design can be included based on the available site, soil, structural, and project information."
+        },
+        {
+          "tag": "h3",
+          "text": "Build Strong from the Start"
+        },
+        {
+          "tag": "h5",
+          "text": "Have a Building Project in Mind?"
+        },
+        {
+          "tag": "p",
+          "text": "Let Nagarjun & Co. provide the structural expertise your project needs."
+        },
+        {
+          "tag": "p",
+          "text": "Structural Design | Architectural Design | Building Plan Approval | Engineering Consultancy"
+        },
+        {
+          "tag": "p",
+          "text": "Plan Right. Design Smart. Build Strong."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is structural design necessary?",
+          "answer": "Structural design determines how the building will safely carry and transfer its various loads through its structural elements and foundation system."
+        },
+        {
+          "question": "Do you provide structural drawings?",
+          "answer": "Yes. We provide detailed structural drawings and reinforcement detailing according to the requirements of the project."
+        },
+        {
+          "question": "Do you work with residential projects?",
+          "answer": "Yes. Our services cover individual houses, villas, apartments, and other residential developments."
+        },
+        {
+          "question": "Can architectural and structural designs be coordinated?",
+          "answer": "Yes. Coordination between architectural and structural requirements is an important part of developing a practical building design."
+        },
+        {
+          "question": "Do you provide foundation design?",
+          "answer": "Yes, foundation design can be included based on the available site, soil, structural, and project information."
+        }
+      ]
+    },
+    {
+      "name": "Layout & Land Approval",
+      "url": "https://nakarjun.com/layout-land-approval/",
+      "summary": "Professional support for DTCP/LPA approvals, layout planning, and land development.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_27_55-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Layout & Land Approval"
+        },
+        {
+          "tag": "h4",
+          "text": "Plan Your Land. Develop with Confidence."
+        },
+        {
+          "tag": "p",
+          "text": "Developing land for residential, commercial, or other permitted purposes requires careful planning and compliance with applicable planning regulations. Nagarjun & Co. provides professional support for layout planning, land development, DTCP/LPA-related approvals, documentation, and technical coordination."
+        },
+        {
+          "tag": "p",
+          "text": "We help property owners and developers understand their land-development requirements and move from an initial site concept towards a properly planned and approval-ready layout."
+        },
+        {
+          "tag": "h4",
+          "text": "What Is Layout & Land Approval?"
+        },
+        {
+          "tag": "p",
+          "text": "Layout approval is the process of obtaining the necessary planning permission for developing a parcel of land into a planned layout, where applicable."
+        },
+        {
+          "tag": "p",
+          "text": "A properly planned layout considers important aspects such as:"
+        },
+        {
+          "tag": "li",
+          "text": "Land-use classification"
+        },
+        {
+          "tag": "li",
+          "text": "Site dimensions and boundaries"
+        },
+        {
+          "tag": "li",
+          "text": "Road access and connectivity"
+        },
+        {
+          "tag": "li",
+          "text": "Plot subdivision"
+        },
+        {
+          "tag": "li",
+          "text": "Open spaces and amenities"
+        },
+        {
+          "tag": "li",
+          "text": "Required setbacks and planning provisions"
+        },
+        {
+          "tag": "li",
+          "text": "Infrastructure requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Applicable development regulations"
+        },
+        {
+          "tag": "p",
+          "text": "The specific requirements depend on the location, land classification, extent, proposed development, and applicable authority."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Layout & Land Approval Services"
+        },
+        {
+          "tag": "h5",
+          "text": "01. Land & Site Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "We review the available property and site information to understand the development possibilities and applicable planning requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "02. Layout Planning"
+        },
+        {
+          "tag": "p",
+          "text": "We prepare practical layout concepts considering plot arrangements, internal roads, access, open spaces, and other relevant planning requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "03. DTCP / LPA Approval Support"
+        },
+        {
+          "tag": "p",
+          "text": "We provide professional technical assistance for applicable DTCP / Local Planning Authority (LPA) approval requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "04. Land Development Guidance"
+        },
+        {
+          "tag": "p",
+          "text": "We help clients understand the planning considerations involved in developing land for permitted residential, commercial, or other purposes."
+        },
+        {
+          "tag": "h5",
+          "text": "05. Documentation & Submission Support"
+        },
+        {
+          "tag": "p",
+          "text": "We assist with the preparation and organisation of required drawings, technical details, and supporting documentation for the approval process."
+        },
+        {
+          "tag": "h5",
+          "text": "06. Revision & Compliance Support"
+        },
+        {
+          "tag": "p",
+          "text": "Where revisions or additional technical information are required, we assist in updating the relevant plans and documentation."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Process"
+        },
+        {
+          "tag": "h5",
+          "text": "01 — Site & Document Review"
+        },
+        {
+          "tag": "p",
+          "text": "We begin by understanding the property, available documents, location, dimensions, and development requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "02 — Planning Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "The site is evaluated against applicable land-use and planning considerations."
+        },
+        {
+          "tag": "h5",
+          "text": "03 — Layout Preparation"
+        },
+        {
+          "tag": "p",
+          "text": "A suitable layout is developed based on the project requirements and applicable regulations."
+        },
+        {
+          "tag": "h5",
+          "text": "04 — Technical Documentation"
+        },
+        {
+          "tag": "p",
+          "text": "Required drawings and supporting technical documents are prepared for the relevant approval process."
+        },
+        {
+          "tag": "h5",
+          "text": "05 — Submission & Coordination"
+        },
+        {
+          "tag": "p",
+          "text": "We assist with submission and provide technical coordination during the applicable stages."
+        },
+        {
+          "tag": "h5",
+          "text": "06 — Approval Support"
+        },
+        {
+          "tag": "p",
+          "text": "We help address revisions, clarifications, and other technical requirements until the relevant process is completed."
+        },
+        {
+          "tag": "h3",
+          "text": "What We Consider in Layout Planning"
+        },
+        {
+          "tag": "h5",
+          "text": "Land Use"
+        },
+        {
+          "tag": "p",
+          "text": "Understanding whether the proposed development is compatible with the applicable land-use classification."
+        },
+        {
+          "tag": "h5",
+          "text": "Road & Access"
+        },
+        {
+          "tag": "p",
+          "text": "Planning appropriate access and internal connectivity for the proposed development."
+        },
+        {
+          "tag": "h5",
+          "text": "Plot Planning"
+        },
+        {
+          "tag": "p",
+          "text": "Arranging plots efficiently while considering applicable planning requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Open Spaces"
+        },
+        {
+          "tag": "p",
+          "text": "Providing required open spaces and common areas wherever applicable."
+        },
+        {
+          "tag": "h5",
+          "text": "Infrastructure"
+        },
+        {
+          "tag": "p",
+          "text": "Considering provisions related to roads, drainage, utilities, and other infrastructure requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Regulatory Compliance"
+        },
+        {
+          "tag": "p",
+          "text": "Ensuring that the proposed layout is prepared with consideration of applicable planning regulations and authority requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Types of Land Development We Support"
+        },
+        {
+          "tag": "p",
+          "text": "Residential Layouts — Planning and approval support for residential plot developments."
+        },
+        {
+          "tag": "p",
+          "text": "Commercial Developments — Technical planning support for suitable commercial land development."
+        },
+        {
+          "tag": "p",
+          "text": "Mixed Developments — Planning assistance for projects involving multiple permitted uses, subject to applicable regulations."
+        },
+        {
+          "tag": "p",
+          "text": "Institutional Developments — Technical support for land planned for educational, institutional, or similar purposes."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Choose Nagarjun & Co.?"
+        },
+        {
+          "tag": "h5",
+          "text": "Professional Expertise"
+        },
+        {
+          "tag": "p",
+          "text": "Engineering and planning knowledge to support your land-development requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Practical Planning"
+        },
+        {
+          "tag": "p",
+          "text": "Layouts are developed with attention to functionality, accessibility, and efficient land utilisation."
+        },
+        {
+          "tag": "h5",
+          "text": "Complete Technical Support"
+        },
+        {
+          "tag": "p",
+          "text": "From initial assessment and planning to documentation and approval coordination."
+        },
+        {
+          "tag": "h5",
+          "text": "Clear Guidance"
+        },
+        {
+          "tag": "p",
+          "text": "We help clients understand the technical requirements and stages involved in the process."
+        },
+        {
+          "tag": "h5",
+          "text": "Accuracy & Compliance"
+        },
+        {
+          "tag": "p",
+          "text": "Our focus is on technically appropriate drawings and documentation prepared with applicable requirements in mind."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Proper Layout Planning Matters"
+        },
+        {
+          "tag": "p",
+          "text": "Land development involves more than simply dividing a property into plots. A well-planned layout can provide better access, connectivity, space utilisation, infrastructure planning, and regulatory compliance."
+        },
+        {
+          "tag": "p",
+          "text": "Professional planning at the beginning can also help identify potential issues before they become major complications during the approval or development stages."
+        },
+        {
+          "tag": "h3",
+          "text": "Plan Before You Develop"
+        },
+        {
+          "tag": "p",
+          "text": "The right layout creates the foundation for successful land development."
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h5",
+          "text": "What is DTCP / LPA approval?"
+        },
+        {
+          "tag": "p",
+          "text": "DTCP and Local Planning Authority approvals relate to applicable planning permissions for land development and layouts, depending on the location and nature of the project."
+        },
+        {
+          "tag": "h5",
+          "text": "Can you help with residential layout approval?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide technical planning and approval support for applicable residential layout developments."
+        },
+        {
+          "tag": "h5",
+          "text": "What documents are required?"
+        },
+        {
+          "tag": "p",
+          "text": "Requirements vary depending on the property and authority. Typically, land ownership and site-related documents, surveys, plans, and other supporting technical documents may be required."
+        },
+        {
+          "tag": "h5",
+          "text": "Can you prepare the layout drawing?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide professional layout planning and technical drawing services based on the project requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Does every land parcel require the same approval?"
+        },
+        {
+          "tag": "p",
+          "text": "No. Approval requirements can differ based on location, land classification, extent, proposed use, and applicable regulations."
+        },
+        {
+          "tag": "h3",
+          "text": "Develop Your Land with the Right Expertise"
+        },
+        {
+          "tag": "h5",
+          "text": "Have a Land Development Project in Mind?"
+        },
+        {
+          "tag": "p",
+          "text": "Let Nagarjun & Co. help you plan your land development with professional technical guidance and approval support."
+        },
+        {
+          "tag": "p",
+          "text": "Layout Planning | DTCP / LPA Approval | Land Development | Engineering Consultancy"
+        },
+        {
+          "tag": "h4",
+          "text": "Plan Smart. Develop Right. Build for the Future."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is DTCP / LPA approval?",
+          "answer": "DTCP and Local Planning Authority approvals relate to applicable planning permissions for land development and layouts, depending on the location and nature of the project."
+        },
+        {
+          "question": "Can you help with residential layout approval?",
+          "answer": "Yes. We provide technical planning and approval support for applicable residential layout developments."
+        },
+        {
+          "question": "What documents are required?",
+          "answer": "Requirements vary depending on the property and authority. Typically, land ownership and site-related documents, surveys, plans, and other supporting technical documents may be required."
+        },
+        {
+          "question": "Can you prepare the layout drawing?",
+          "answer": "Yes. We provide professional layout planning and technical drawing services based on the project requirements."
+        },
+        {
+          "question": "Does every land parcel require the same approval?",
+          "answer": "No. Approval requirements can differ based on location, land classification, extent, proposed use, and applicable regulations."
+        }
+      ]
+    },
+    {
+      "name": "Property Valuation",
+      "url": "https://nakarjun.com/property-valuation/",
+      "summary": "Accurate valuation of land and buildings for various official and financial requirements.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_35_02-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Property Valuation"
+        },
+        {
+          "tag": "h4",
+          "text": "Know the True Value of Your Property"
+        },
+        {
+          "tag": "p",
+          "text": "A property valuation provides an informed assessment of the market value of land and buildings based on factors such as location, property characteristics, development potential, prevailing market conditions, and the purpose of the valuation."
+        },
+        {
+          "tag": "p",
+          "text": "At Nagarjun & Co., we provide professional valuation services for residential, commercial, industrial, and other properties, with a focus on accurate assessment, proper documentation, and professional reporting."
+        },
+        {
+          "tag": "h4",
+          "text": "What Is Property Valuation?"
+        },
+        {
+          "tag": "p",
+          "text": "Property valuation is the professional process of determining the value of a property for a specific purpose. A proper valuation considers both the land and the building, along with relevant physical, legal, technical, and market factors."
+        },
+        {
+          "tag": "p",
+          "text": "The valuation may be required for:"
+        },
+        {
+          "tag": "li",
+          "text": "Bank and financial requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Property transactions"
+        },
+        {
+          "tag": "li",
+          "text": "Income Tax requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Loan and mortgage purposes"
+        },
+        {
+          "tag": "li",
+          "text": "Insurance-related requirements"
+        },
+        {
+          "tag": "li",
+          "text": "Legal and official purposes"
+        },
+        {
+          "tag": "li",
+          "text": "Asset assessment"
+        },
+        {
+          "tag": "li",
+          "text": "Other statutory or professional requirements"
+        },
+        {
+          "tag": "p",
+          "text": "The applicable valuation methodology and documentation can vary depending on the purpose and type of property."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Property Valuation Services"
+        },
+        {
+          "tag": "h5",
+          "text": "01. Land Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Assessment of land value considering its location, extent, accessibility, land use, development potential, and relevant market factors."
+        },
+        {
+          "tag": "h5",
+          "text": "02. Building Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Assessment of residential, commercial, industrial, and other buildings based on construction characteristics, age, condition, usage, and other relevant factors."
+        },
+        {
+          "tag": "h5",
+          "text": "03. Residential Property Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Professional valuation of houses, villas, apartments, and other residential properties."
+        },
+        {
+          "tag": "h5",
+          "text": "04. Commercial & Industrial Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Valuation support for shops, offices, commercial buildings, factories, warehouses, and other applicable properties."
+        },
+        {
+          "tag": "h5",
+          "text": "05. Bank & Financial Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Professional valuation reports for applicable banking and financial requirements, subject to the requirements of the concerned institution."
+        },
+        {
+          "tag": "h5",
+          "text": "06. Government & Statutory Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "Valuation services for applicable government, taxation, legal, and other official requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Valuation Process"
+        },
+        {
+          "tag": "h5",
+          "text": "01 — Property Details"
+        },
+        {
+          "tag": "p",
+          "text": "We collect the relevant property, ownership, location, and project information."
+        },
+        {
+          "tag": "h5",
+          "text": "02 — Site Inspection"
+        },
+        {
+          "tag": "p",
+          "text": "Where required, we inspect the property and assess its physical characteristics and existing condition."
+        },
+        {
+          "tag": "h5",
+          "text": "03 — Market & Technical Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "We consider relevant location, market, land, building, and technical factors."
+        },
+        {
+          "tag": "h5",
+          "text": "04 — Valuation Analysis"
+        },
+        {
+          "tag": "p",
+          "text": "Appropriate valuation considerations and methodologies are applied based on the purpose and nature of the property."
+        },
+        {
+          "tag": "h5",
+          "text": "05 — Report Preparation"
+        },
+        {
+          "tag": "p",
+          "text": "The findings are compiled into a professional valuation report with relevant supporting details."
+        },
+        {
+          "tag": "h5",
+          "text": "06 — Professional Delivery"
+        },
+        {
+          "tag": "p",
+          "text": "The completed report is provided for the intended purpose, subject to applicable requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Factors We Consider"
+        },
+        {
+          "tag": "p",
+          "text": "Location — Accessibility, surrounding development, neighbourhood, and location characteristics."
+        },
+        {
+          "tag": "p",
+          "text": "Land Characteristics — Extent, shape, frontage, land use, development potential, and applicable planning considerations."
+        },
+        {
+          "tag": "p",
+          "text": "Building Details — Type of construction, built-up area, age, condition, specifications, and usage."
+        },
+        {
+          "tag": "p",
+          "text": "Market Conditions — Relevant market trends and comparable property considerations where appropriate."
+        },
+        {
+          "tag": "p",
+          "text": "Development Potential — Permitted and practical development potential based on available information and applicable requirements."
+        },
+        {
+          "tag": "p",
+          "text": "Property Documents — Relevant title, approval, tax, plan, and other supporting documents where applicable."
+        },
+        {
+          "tag": "h3",
+          "text": "Properties We Value"
+        },
+        {
+          "tag": "h5",
+          "text": "Residential Properties"
+        },
+        {
+          "tag": "p",
+          "text": "Independent houses, villas, apartments, and residential buildings."
+        },
+        {
+          "tag": "h5",
+          "text": "Commercial Properties"
+        },
+        {
+          "tag": "p",
+          "text": "Shops, offices, showrooms, commercial complexes, and business premises."
+        },
+        {
+          "tag": "h5",
+          "text": "Industrial Properties"
+        },
+        {
+          "tag": "p",
+          "text": "Factories, warehouses, workshops, and industrial buildings."
+        },
+        {
+          "tag": "h5",
+          "text": "Land & Development Properties"
+        },
+        {
+          "tag": "p",
+          "text": "Vacant land, development sites, and other applicable land parcels."
+        },
+        {
+          "tag": "h5",
+          "text": "Institutional Properties"
+        },
+        {
+          "tag": "p",
+          "text": "Educational, healthcare, office, and other institutional properties."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Choose Nagarjun & Co.?"
+        },
+        {
+          "tag": "h5",
+          "text": "Professional Expertise"
+        },
+        {
+          "tag": "p",
+          "text": "Our valuation services are supported by engineering and property-related technical knowledge."
+        },
+        {
+          "tag": "h5",
+          "text": "Detailed Assessment"
+        },
+        {
+          "tag": "p",
+          "text": "We consider relevant physical, technical, location, and market factors before arriving at the valuation."
+        },
+        {
+          "tag": "h5",
+          "text": "Reliable Documentation"
+        },
+        {
+          "tag": "p",
+          "text": "We provide professionally prepared reports with relevant property details and supporting information."
+        },
+        {
+          "tag": "h5",
+          "text": "Purpose-Based Valuation"
+        },
+        {
+          "tag": "p",
+          "text": "The approach is aligned with the intended purpose and applicable requirements of the valuation."
+        },
+        {
+          "tag": "h5",
+          "text": "Professional Integrity"
+        },
+        {
+          "tag": "p",
+          "text": "We maintain a transparent and responsible approach throughout the valuation process."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Is Property Valuation Important?"
+        },
+        {
+          "tag": "p",
+          "text": "Knowing the appropriate value of a property can help owners, buyers, lenders, institutions, and other stakeholders make informed decisions."
+        },
+        {
+          "tag": "p",
+          "text": "A professional valuation can provide a structured assessment of the property’s value based on relevant technical, physical, and market considerations, rather than relying only on assumptions or informal estimates."
+        },
+        {
+          "tag": "h3",
+          "text": "Make Decisions with Better Information"
+        },
+        {
+          "tag": "p",
+          "text": "Understand your property’s value. Plan your next move with confidence."
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h5",
+          "text": "What documents are required for property valuation?"
+        },
+        {
+          "tag": "p",
+          "text": "The requirements depend on the purpose and type of property. Property ownership documents, plans, tax records, approval documents, and other relevant information may be requested where applicable."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you value both land and buildings?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide valuation services for land, buildings, and combined land-and-building properties."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you provide valuation for bank purposes?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes, we provide professional valuation services for applicable banking and financial requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you inspect the property?"
+        },
+        {
+          "tag": "p",
+          "text": "A physical site inspection may be undertaken where required for the nature and purpose of the valuation."
+        },
+        {
+          "tag": "h5",
+          "text": "How is property value determined?"
+        },
+        {
+          "tag": "p",
+          "text": "The assessment can consider location, land characteristics, building details, age and condition, market factors, development potential, and the specific purpose of the valuation."
+        },
+        {
+          "tag": "h3",
+          "text": "Get a Professional Property Valuation"
+        },
+        {
+          "tag": "h4",
+          "text": "Need to Know What Your Property Is Worth?"
+        },
+        {
+          "tag": "p",
+          "text": "Nagarjun & Co. provides professional property valuation and engineering consultancy services with a focus on accuracy, technical assessment, and dependable reporting."
+        },
+        {
+          "tag": "p",
+          "text": "Property Valuation | Engineering Consultancy | Building Plan Approval | Structural Design"
+        },
+        {
+          "tag": "h5",
+          "text": "Your Property. Our Expertise. A Value You Can Understand."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What documents are required for property valuation?",
+          "answer": "The requirements depend on the purpose and type of property. Property ownership documents, plans, tax records, approval documents, and other relevant information may be requested where applicable."
+        },
+        {
+          "question": "Do you value both land and buildings?",
+          "answer": "Yes. We provide valuation services for land, buildings, and combined land-and-building properties."
+        },
+        {
+          "question": "Do you provide valuation for bank purposes?",
+          "answer": "Yes, we provide professional valuation services for applicable banking and financial requirements."
+        },
+        {
+          "question": "Do you inspect the property?",
+          "answer": "A physical site inspection may be undertaken where required for the nature and purpose of the valuation."
+        },
+        {
+          "question": "How is property value determined?",
+          "answer": "The assessment can consider location, land characteristics, building details, age and condition, market factors, development potential, and the specific purpose of the valuation."
+        }
+      ]
+    },
+    {
+      "name": "Civil Construction",
+      "url": "https://nakarjun.com/civil-construction/",
+      "summary": "Reliable construction solutions focused on quality, safety, and proper execution from start to finish.",
+      "image": "source/media/ChatGPT-Image-Sep-5-2026-12_43_04-AM.png",
+      "blocks": [
+        {
+          "tag": "h2",
+          "text": "Civil Construction"
+        },
+        {
+          "tag": "h5",
+          "text": "From Concept to Concrete — Building with Quality & Confidence"
+        },
+        {
+          "tag": "p",
+          "text": "At Nagarjun & Co., we provide professional civil construction services focused on quality workmanship, proper planning, structural safety, and efficient project execution. We bring together our engineering expertise and construction knowledge to help transform approved plans and designs into well-built spaces."
+        },
+        {
+          "tag": "p",
+          "text": "Whether it is a residential home, commercial building, industrial facility, or institutional project, our approach focuses on delivering construction that is practical, durable, and aligned with the approved design and project requirements."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Civil Construction Services"
+        },
+        {
+          "tag": "h5",
+          "text": "01. Residential Construction"
+        },
+        {
+          "tag": "p",
+          "text": "Complete construction support for individual houses, villas, and residential buildings, from foundation to finishing."
+        },
+        {
+          "tag": "h5",
+          "text": "02. Commercial Construction"
+        },
+        {
+          "tag": "p",
+          "text": "Construction solutions for shops, offices, showrooms, commercial complexes, and business spaces with attention to functionality and quality."
+        },
+        {
+          "tag": "h5",
+          "text": "03. Industrial Construction"
+        },
+        {
+          "tag": "p",
+          "text": "Professional execution support for factories, warehouses, workshops, and industrial buildings, considering project-specific structural and functional requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "04. Institutional Construction"
+        },
+        {
+          "tag": "p",
+          "text": "Construction services for schools, colleges, offices, healthcare facilities, and other institutional buildings."
+        },
+        {
+          "tag": "h5",
+          "text": "05. Structural & Civil Works"
+        },
+        {
+          "tag": "p",
+          "text": "Execution of essential civil and structural components including foundations, columns, beams, slabs, masonry, plastering, flooring, and related works."
+        },
+        {
+          "tag": "h5",
+          "text": "06. Project Execution Support"
+        },
+        {
+          "tag": "p",
+          "text": "Technical coordination and construction support to help maintain quality, safety, planning, and efficient execution throughout the project."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Construction Process"
+        },
+        {
+          "tag": "h5",
+          "text": "01 — Project Planning"
+        },
+        {
+          "tag": "p",
+          "text": "We understand the project scope, approved drawings, specifications, requirements, and execution plan."
+        },
+        {
+          "tag": "h5",
+          "text": "02 — Site Preparation"
+        },
+        {
+          "tag": "p",
+          "text": "The site is prepared for construction, including necessary setting-out and preliminary works."
+        },
+        {
+          "tag": "h5",
+          "text": "03 — Foundation"
+        },
+        {
+          "tag": "p",
+          "text": "Foundation works are carried out based on the approved structural design and site requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "04 — Structural Construction"
+        },
+        {
+          "tag": "p",
+          "text": "Columns, beams, slabs, staircases, and other structural elements are executed according to the structural drawings."
+        },
+        {
+          "tag": "h5",
+          "text": "05 — Building Works"
+        },
+        {
+          "tag": "p",
+          "text": "Masonry, plastering, flooring, doors, windows, and other civil works are completed as per the project specifications."
+        },
+        {
+          "tag": "h5",
+          "text": "06 — Finishing & Handover"
+        },
+        {
+          "tag": "p",
+          "text": "Finishing works, quality checks, site review, and final project completion are carried out before handover."
+        },
+        {
+          "tag": "h3",
+          "text": "Quality at Every Stage"
+        },
+        {
+          "tag": "p",
+          "text": "Good construction begins with proper planning and continues with disciplined execution. We focus on maintaining quality throughout the construction process."
+        },
+        {
+          "tag": "h5",
+          "text": "Material Quality"
+        },
+        {
+          "tag": "p",
+          "text": "Using appropriate construction materials based on project specifications and requirements."
+        },
+        {
+          "tag": "h5",
+          "text": "Workmanship"
+        },
+        {
+          "tag": "p",
+          "text": "Attention to detail in structural, civil, and finishing works."
+        },
+        {
+          "tag": "h5",
+          "text": "Technical Coordination"
+        },
+        {
+          "tag": "p",
+          "text": "Construction activities are coordinated with architectural and structural drawings."
+        },
+        {
+          "tag": "h5",
+          "text": "Safety"
+        },
+        {
+          "tag": "p",
+          "text": "Maintaining appropriate safety practices throughout the construction process."
+        },
+        {
+          "tag": "h5",
+          "text": "Quality Checks"
+        },
+        {
+          "tag": "p",
+          "text": "Regular monitoring of important construction activities to maintain the required standards."
+        },
+        {
+          "tag": "h3",
+          "text": "Types of Projects"
+        },
+        {
+          "tag": "p",
+          "text": "Residential — Homes, villas, apartments, and residential developments."
+        },
+        {
+          "tag": "p",
+          "text": "Commercial — Offices, shops, showrooms, and commercial buildings."
+        },
+        {
+          "tag": "p",
+          "text": "Industrial — Factories, warehouses, workshops, and industrial facilities."
+        },
+        {
+          "tag": "p",
+          "text": "Institutional — Schools, colleges, offices, healthcare and other institutional buildings."
+        },
+        {
+          "tag": "h3",
+          "text": "Why Choose Nagarjun & Co.?"
+        },
+        {
+          "tag": "h5",
+          "text": "Engineering Expertise"
+        },
+        {
+          "tag": "p",
+          "text": "Our construction approach is supported by professional engineering knowledge and technical understanding."
+        },
+        {
+          "tag": "h5",
+          "text": "Integrated Services"
+        },
+        {
+          "tag": "p",
+          "text": "Architectural design, structural design, plan approval, and construction can be coordinated through one professional team."
+        },
+        {
+          "tag": "h5",
+          "text": "Quality-Focused Execution"
+        },
+        {
+          "tag": "p",
+          "text": "We focus on workmanship, materials, technical accuracy, and proper construction practices."
+        },
+        {
+          "tag": "h5",
+          "text": "Transparent Approach"
+        },
+        {
+          "tag": "p",
+          "text": "Clear communication about project requirements and construction stages."
+        },
+        {
+          "tag": "h5",
+          "text": "Reliable Support"
+        },
+        {
+          "tag": "p",
+          "text": "Professional technical guidance throughout the relevant stages of your project."
+        },
+        {
+          "tag": "h3",
+          "text": "Building More Than Structures"
+        },
+        {
+          "tag": "p",
+          "text": "A building is a long-term investment. Every foundation, column, beam, wall, and finishing detail contributes to its overall quality and performance."
+        },
+        {
+          "tag": "p",
+          "text": "At Nagarjun & Co., our objective is to combine engineering knowledge with practical construction execution to create spaces that are built with care and designed to serve their purpose for years to come."
+        },
+        {
+          "tag": "h3",
+          "text": "Our Construction Philosophy"
+        },
+        {
+          "tag": "p",
+          "text": "Plan Right. Build Strong. Deliver with Confidence."
+        },
+        {
+          "tag": "h3",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h5",
+          "text": "Do you undertake residential construction?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. We provide civil construction solutions for individual houses, villas, and other residential projects."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you handle commercial and industrial projects?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Our services can support commercial, industrial, institutional, and other suitable building projects."
+        },
+        {
+          "tag": "h5",
+          "text": "Can you coordinate construction with structural drawings?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Construction activities can be coordinated with the approved architectural and structural drawings to support accurate execution."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you provide complete construction services?"
+        },
+        {
+          "tag": "p",
+          "text": "The scope of construction can be tailored to the specific project, from selected civil works to broader project execution support."
+        },
+        {
+          "tag": "h5",
+          "text": "Do you provide architectural and structural design?"
+        },
+        {
+          "tag": "p",
+          "text": "Yes. Nagarjun & Co. also provides architectural and structural design services, allowing the relevant technical aspects of a project to be coordinated."
+        },
+        {
+          "tag": "h3",
+          "text": "Ready to Build?"
+        },
+        {
+          "tag": "h5",
+          "text": "Your Plan Deserves the Right Execution."
+        },
+        {
+          "tag": "p",
+          "text": "Nagarjun & Co. combines engineering expertise, professional planning, and construction support to help turn your approved plans into quality-built spaces."
+        },
+        {
+          "tag": "p",
+          "text": "Civil Construction | Structural Design | Architectural Design | Building Plan Approval"
+        },
+        {
+          "tag": "h5",
+          "text": "From Foundation to Finish — Built with Expertise."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do you undertake residential construction?",
+          "answer": "Yes. We provide civil construction solutions for individual houses, villas, and other residential projects."
+        },
+        {
+          "question": "Do you handle commercial and industrial projects?",
+          "answer": "Yes. Our services can support commercial, industrial, institutional, and other suitable building projects."
+        },
+        {
+          "question": "Can you coordinate construction with structural drawings?",
+          "answer": "Yes. Construction activities can be coordinated with the approved architectural and structural drawings to support accurate execution."
+        },
+        {
+          "question": "Do you provide complete construction services?",
+          "answer": "The scope of construction can be tailored to the specific project, from selected civil works to broader project execution support."
+        },
+        {
+          "question": "Do you provide architectural and structural design?",
+          "answer": "Yes. Nagarjun & Co. also provides architectural and structural design services, allowing the relevant technical aspects of a project to be coordinated."
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "title": "From Architectural Design to Construction",
+      "url": "https://nakarjun.com/2026/09/04/from-architectural-design-to-construction/",
+      "author": "admin",
+      "category": "Nagarjun",
+      "published": "2026-09-04T17:52:06+00:00",
+      "updated": "2026-09-04T17:52:57+00:00",
+      "text": "A successful construction project requires more than a good idea—it needs careful planning, accurate design, and professional execution. From architectural planning and structural design to approvals and construction support, Nagarjun & Co. brings the essential technical aspects together to help turn your vision into a practical and well-planned project.",
+      "image": "source/media/ChatGPT-Image-Sep-4-2026-11_16_18-PM.png"
+    },
+    {
+      "title": "Why Structural Design Matters in Every Building",
+      "url": "https://nakarjun.com/2026/09/04/why-structural-design-matters-in-every-building/",
+      "author": "admin",
+      "category": "Nagarjun",
+      "published": "2026-09-04T17:50:29+00:00",
+      "updated": "2026-09-04T17:51:16+00:00",
+      "text": "A beautiful building begins with a strong structure. Structural design determines how a building safely supports its own weight and the loads it will experience throughout its life. Our structural design services focus on strength, stability, safety, and efficient use of materials, providing reliable technical solutions for residential, commercial, and other building projects.",
+      "image": "source/media/ChatGPT-Image-Sep-4-2026-11_15_36-PM.png"
+    },
+    {
+      "title": "Building Plan Approval: What You Need to Know",
+      "url": "https://nakarjun.com/2026/09/04/building-plan-approval-what-you-need-to-know/",
+      "author": "admin",
+      "category": "Nagarjun",
+      "published": "2026-09-04T17:47:39+00:00",
+      "updated": "2026-09-04T17:49:45+00:00",
+      "text": "Planning to construct a new building? Obtaining the necessary building plan approval is an important first step. A properly prepared plan helps ensure that your project follows applicable planning and building regulations. At Nagarjun & Co., we assist with plan preparation, documentation, submission, and professional approval support, helping make the process more organised and straightforward.",
+      "image": "source/media/ChatGPT-Image-Sep-4-2026-11_15_30-PM.png"
+    }
+  ]
+}
