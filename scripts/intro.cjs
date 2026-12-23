@@ -21,22 +21,29 @@ const base = process.env.PREVIEW_URL || "http://localhost:3000";
       });
       await p.addInitScript(() => {
         window.track = [];
-        const t = performance.now();
+        let started;
         function sample() {
           const intro = document.querySelector(".introMark");
           const nav = document.querySelector("header .brand img");
           if (intro && nav) {
             let a = intro.getBoundingClientRect(),
               b = nav.getBoundingClientRect();
-            if (a.width > 0)
+            if (a.width > 0) {
+              started ??= performance.now();
               window.track.push([
-                Math.round(performance.now() - t),
+                Math.round(performance.now() - started),
                 Math.round(a.x - b.x),
                 Math.round(a.y - b.y),
                 Math.round(a.width - b.width),
               ]);
+            }
           }
-          if (performance.now() - t < 5000) requestAnimationFrame(sample);
+          // A cold network load can take longer than the entire animation.
+          if (
+            document.readyState === "loading" ||
+            document.documentElement?.hasAttribute("data-opening")
+          )
+            requestAnimationFrame(sample);
         }
         requestAnimationFrame(sample);
       });
