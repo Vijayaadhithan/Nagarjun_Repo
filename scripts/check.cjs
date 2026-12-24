@@ -147,14 +147,40 @@ const pages = [
           broken.every((t) => pages.includes(t)),
           path + ": " + broken.filter((t) => !pages.includes(t)),
         );
-        for (const width of [320, 390, 768, 1090, 1440]) {
+        const logos = await p
+          .locator(".brand img")
+          .evaluateAll((imgs) =>
+            imgs.map((img) => [
+              img.getAttribute("src"),
+              img.naturalWidth,
+              img.naturalHeight,
+            ]),
+          );
+        assert.deepEqual(
+          logos,
+          Array(2).fill(["/nakarjun-logo.jpg", 1600, 452]),
+          path,
+        );
+        for (const width of [320, 390, 768, 1081, 1090, 1251, 1440]) {
           await p.setViewportSize({ width, height: 870 });
-          const dims = await p.evaluate(() => [
-            document.body.scrollWidth,
-            document.querySelector("header").scrollWidth,
-          ]);
-          if (dims.some((w) => w > width + 1))
-            errors.push({ path, width, dims });
+          const { contentWidth, wrapped } = await p.evaluate(() => {
+            const contentWidth = Math.max(
+              document.body.scrollWidth,
+              document.querySelector("header").scrollWidth,
+            );
+            const wrapped = Array.from(
+              document.querySelectorAll(".navitem > a"),
+            )
+              .filter(
+                (link) =>
+                  link.clientHeight >
+                  parseFloat(getComputedStyle(link).lineHeight) + 1,
+              )
+              .map((link) => link.textContent);
+            return { contentWidth, wrapped };
+          });
+          if (contentWidth > width + 1 || wrapped.length)
+            errors.push({ path, width, contentWidth, wrapped });
         }
       }
       console.log("Verified 15 routes in", lang || "en");

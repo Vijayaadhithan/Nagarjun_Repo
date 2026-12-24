@@ -20,10 +20,9 @@ html[data-opening] .intro {
 .introPaper {
   position: absolute;
   inset: 0;
-  background: var(--cream);
+  background: radial-gradient(ellipse, white 30%, var(--cream));
 }
-.introPaper:before {
-  content: "";
+.introGrid {
   position: absolute;
   inset: 0;
   background-image:
@@ -33,43 +32,30 @@ html[data-opening] .intro {
   background-size: 42px 42px;
   mask-image: radial-gradient(ellipse, #000 0%, transparent 75%);
 }
-.introCenter {
-  display: grid;
-  justify-items: center;
-  gap: clamp(16px, 4vh, 36px);
-  position: relative;
-}
 .introMark {
+  display: block;
   position: relative;
-  width: clamp(90px, 16vmin, 165px);
+  width: min(84vw, 66vh, 548px);
+  aspect-ratio: 1600 / 452;
+}
+.introMark svg,
+.introMark img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 .introMark svg {
-  width: 100%;
-  display: block;
+  overflow: visible;
+  mix-blend-mode: multiply;
 }
-.introLines {
+.introMark img {
   position: absolute;
   inset: 0;
-  overflow: visible;
-  color: #8e9e92;
-}
-.introWord {
   opacity: 0;
-  display: block;
-  font:
-    600 clamp(34px, 6.1vmin, 62px)/1.15 Editorial,
-    serif;
-  letter-spacing: -0.043em;
-  text-align: left;
 }
-.introWord small {
-  display: block;
-  font:
-    650 0.29em/1.3 Studio,
-    sans-serif;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  margin-top: 0.625em;
+.introWord,
+.introTagline {
+  opacity: 0;
 }
 .skip {
   position: absolute;

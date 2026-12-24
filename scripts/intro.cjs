@@ -58,6 +58,16 @@ const base = process.env.PREVIEW_URL || "http://localhost:3000";
         null,
         { timeout: 4800 },
       );
+      const offsets = await p
+        .locator(".introStroke")
+        .evaluateAll((paths) =>
+          paths.map((path) => path.getAttribute("stroke-dashoffset")),
+        );
+      assert.deepEqual(
+        offsets,
+        ["0", "0", "0"],
+        "Reveal all three letters before handoff",
+      );
       await p.screenshot({ path: "/private/tmp/nak-open" + w + ".png" });
       await p.waitForSelector("html:not([data-opening])", { timeout: 4000 });
       console.log(

@@ -3,13 +3,24 @@
 import { useLayoutEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { Flip } from "gsap/Flip";
-import { brand } from "@/lib/content";
-
-const strokes = [
-  "M3 52V17L22 5v7L9 20v32z",
-  "M13 52V21l6-4 18 20V13l6-4v43l-24-26v26z",
-  "M23 17L53 0v52h-6V10L27 22z",
-  "M23 36l14 16H23z",
+// Clip along the white gaps in the original JPEG. The strokes reveal pixels
+// from the artwork and never supply the lettering or its colour.
+const letters = [
+  {
+    id: "n",
+    region: "M0 0H65L211 156V326H0Z",
+    stroke: "M225 317L25 95L186 172L42 20",
+  },
+  {
+    id: "a",
+    region: "M65 0H365L211 156Z",
+    stroke: "M228 142L111 18H336L257 23L176 108",
+  },
+  {
+    id: "c",
+    region: "M365 0H430V326H211V156Z",
+    stroke: "M340 160L399 98L353 49L235 166V288L315 192",
+  },
 ];
 
 export default function Intro({ ta }: { ta: boolean }) {
@@ -18,7 +29,8 @@ export default function Intro({ ta }: { ta: boolean }) {
     const html = document.documentElement;
     if (!html.hasAttribute("data-opening")) return;
     const stage = ref.current!;
-    const header = document.querySelector<HTMLElement>("header .brand")!;
+    const header =
+      document.querySelector<HTMLImageElement>("header .brand img")!;
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     gsap.registerPlugin(Flip);
     let finished = false;
@@ -35,9 +47,8 @@ export default function Intro({ ta }: { ta: boolean }) {
     const animation = gsap.timeline({ onComplete: done });
     ctx.add(() => {
       const mark = stage.querySelector<HTMLElement>(".introMark")!;
-      const word = stage.querySelector<HTMLElement>(".introWord")!;
       const lines = stage.querySelectorAll(".introLines path");
-      const paths = stage.querySelectorAll(".introMark path");
+      const paths = stage.querySelectorAll(".introStroke");
       const nav = document.querySelectorAll("header .navitem, header .actions");
       animation
         .from(
@@ -53,31 +64,34 @@ export default function Intro({ ta }: { ta: boolean }) {
         .to(
           paths,
           {
-            strokeDashoffset: 0,
-            stagger: 0.105,
-            duration: 0.76,
+            attr: { "stroke-dashoffset": 0 },
+            stagger: 0.2,
+            duration: 0.61,
             ease: "power2.inOut",
           },
-          0.19,
+          0.25,
         )
+        .to(".introGrid", { opacity: 0, duration: 0.58 }, 1.18)
+        .to(".introLines", { opacity: 0, duration: 0.36 }, 0.99)
         .to(
-          paths,
-          { fillOpacity: 1, duration: 0.38, stagger: 0.045, strokeWidth: 0 },
-          0.93,
+          ".introLetters",
+          {
+            attr: { transform: "translate(0 0)" },
+            duration: 0.5,
+            ease: "power3.inOut",
+          },
+          1.14,
         )
-        .to(".introLines", { opacity: 0, duration: 0.48 }, 1.17)
-        .fromTo(
-          word,
-          { opacity: 0, y: 9 },
-          { opacity: 1, y: 0, duration: 0.36 },
-          1.17,
+        .to(".introWord", { opacity: 1, duration: 0.29 }, 1.41)
+        .to(
+          ".introRule",
+          { attr: { width: 1600 }, duration: 0.39, ease: "power2.inOut" },
+          1.39,
         )
-        .fromTo(
-          ".introWord small",
-          { opacity: 0, letterSpacing: ".29em" },
-          { opacity: 1, letterSpacing: ".16em", duration: 0.34 },
-          1.33,
-        )
+        .to(".introTagline", { opacity: 1, duration: 0.21 }, 1.6)
+        // Use the single, unmasked image for the move into the header.
+        .set(".introMark img", { opacity: 1 }, 1.82)
+        .set(".introMark svg", { visibility: "hidden" }, 1.82)
         .to(".introPaper, .skip", { opacity: 0, duration: 0.54 }, 1.98)
         .from(nav, { opacity: 0, y: -8, stagger: 0.039, duration: 0.28 }, 2.15)
         .from(
@@ -93,19 +107,13 @@ export default function Intro({ ta }: { ta: boolean }) {
         .call(() => window.dispatchEvent(new Event("studio-reveal")), [], 2.13)
         .call(
           () => {
-            // Fit only after the intro lettering has settled and fonts have loaded.
-            for (const [from, to] of [
-              [mark, header.children[0]],
-              [word, header.children[1]],
-            ] as const) {
-              const fit = Flip.fit(from, to, { scale: true, getVars: true });
-              if (fit)
-                animation.to(
-                  from,
-                  { ...fit, duration: 0.73, ease: "power3.inOut" },
-                  1.92,
-                );
-            }
+            const fit = Flip.fit(mark, header, { scale: true, getVars: true });
+            if (fit)
+              animation.to(
+                mark,
+                { ...fit, duration: 0.73, ease: "power3.inOut" },
+                1.92,
+              );
           },
           [],
           1.89,
@@ -139,47 +147,98 @@ export default function Intro({ ta }: { ta: boolean }) {
       className="intro"
       aria-label={ta ? "அறிமுகத்தைத் தவிர்க்க" : "Skip introduction"}
     >
-      <span className="introPaper" />
-      <span className="introCenter" aria-hidden="true">
-        <span className="introMark">
-          <svg
-            className="introLines"
-            viewBox="0 0 56 58"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth=".29"
-          >
-            {[
-              "M-56 52H112 M-24 0H84",
-              "M3 -19V71 M53 -19V71",
-              "M-16 29L64 -20 M-11 37L73 -12",
-              "M13 -7V67 M43 -7V67",
-              "M-4 -9L63 65 M-6 1L57 71",
-              "M-25 17H87 M-25 36H87",
-              "M-.4 -3L6.4 3 M49.6 -3L56.4 3 M-.4 49L6.4 55 M49.6 49L56.4 55",
-            ].map((d) => (
-              <path key={d} d={d} pathLength="1" strokeDasharray="1" />
+      <span className="introPaper">
+        <span className="introGrid" />
+      </span>
+      <span className="introMark" aria-hidden="true">
+        <svg viewBox="0 0 1600 452">
+          <defs>
+            <image
+              id="introArt"
+              href="/nakarjun-logo.jpg"
+              width="1600"
+              height="452"
+            />
+            {letters.map(({ id, region }) => (
+              <clipPath key={id} id={`region-${id}`}>
+                <path d={region} />
+              </clipPath>
             ))}
-          </svg>
-          <svg viewBox="0 0 56 58" fillOpacity="0" strokeWidth=".55">
-            {strokes.map((d, i) => (
-              <path
-                d={d}
-                key={d}
-                pathLength="1"
-                strokeDasharray="1"
-                strokeDashoffset="1"
-                stroke="currentColor"
-                fill="currentColor"
-                style={{ color: i < 2 ? "#0f4035" : "#b78d4b" }}
-              />
+            {letters.map(({ id, stroke }) => (
+              <mask
+                key={id}
+                id={`reveal-${id}`}
+                maskUnits="userSpaceOnUse"
+                x="0"
+                y="0"
+                width="430"
+                height="326"
+              >
+                <path
+                  className="introStroke"
+                  d={stroke}
+                  pathLength="1"
+                  strokeDasharray="1"
+                  strokeDashoffset="1"
+                  stroke="white"
+                  strokeWidth="68"
+                  strokeLinejoin="round"
+                  fill="none"
+                />
+              </mask>
             ))}
-          </svg>
-        </span>
-        <span className="introWord">
-          {brand}
-          <small>Valuers · Consultants · Engineers</small>
-        </span>
+            <clipPath id="introName">
+              <path d="M430 0H1600V242H920V326H430Z" />
+            </clipPath>
+            <clipPath id="introUnderline">
+              <path d="M0 326H920V242H1600V370H0Z" />
+            </clipPath>
+            <clipPath id="introSweep">
+              <rect className="introRule" width="0" height="370" />
+            </clipPath>
+            <clipPath id="introServices">
+              <rect y="370" width="1600" height="82" />
+            </clipPath>
+          </defs>
+          <g className="introLetters" transform="translate(586 65)">
+            <g
+              className="introLines"
+              fill="none"
+              stroke="#91a69d"
+              strokeWidth="1.5"
+            >
+              {[
+                "M-175 6H605 M-105 316H530",
+                "M8 -100V370 M421 -100V370",
+                "M-74 4L276 401 M-4 -60L290 245",
+                "M134 245L450 -72 M161 376L514 4",
+                "M211 -135V438 M-108 98H536",
+                "M-3 -5L19 17 M410 -5L432 17 M200 305L222 327",
+              ].map((d) => (
+                <path key={d} d={d} pathLength="1" strokeDasharray="1" />
+              ))}
+            </g>
+            {letters.map(({ id }) => (
+              <g key={id} clipPath={`url(#region-${id})`}>
+                <use href="#introArt" mask={`url(#reveal-${id})`} />
+              </g>
+            ))}
+          </g>
+          <use
+            className="introWord"
+            href="#introArt"
+            clipPath="url(#introName)"
+          />
+          <g clipPath="url(#introSweep)">
+            <use href="#introArt" clipPath="url(#introUnderline)" />
+          </g>
+          <use
+            className="introTagline"
+            href="#introArt"
+            clipPath="url(#introServices)"
+          />
+        </svg>
+        <img src="/nakarjun-logo.jpg" width="1600" height="452" alt="" />
       </span>
       <span className="skip">
         {ta ? "தவிர்" : "Skip intro"} <span>↗</span>

@@ -44,7 +44,7 @@ Run the browser tests against the deployed demo with `PREVIEW_URL=https://nagarj
 
 ## Opening sequence
 
-The first visit to the English or Tamil homepage plays the intro once per tab session. A tap, click or key press skips it. The intro stays off for reduced motion, direct section links and browsers without available session storage. Use `/?intro=replay` to see it again. The release timer keeps the page accessible if the animation bundle fails to load. Header artwork lives in `public/mark.svg`; keep the matching paths in `components/Intro.tsx` in sync.
+The first visit to the English or Tamil homepage plays the intro once per tab session. A tap, click or key press skips it. The intro stays off for reduced motion, direct section links and browsers without available session storage. Use `/?intro=replay` to see it again. The release timer keeps the page accessible if the animation bundle fails to load. The header, footer and intro use the original 1600 × 452 artwork in `public/nakarjun-logo.jpg`. The SVG masks in `components/Intro.tsx` follow that image’s coordinates. The favicon frames the diamond in the original site’s square thumbnail.
 
 ## Content and media
 

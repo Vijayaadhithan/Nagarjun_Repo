@@ -13,11 +13,7 @@ import {
 export function Logo({ ta }: { ta: boolean }) {
   return (
     <a href={local(ta)} className="brand" aria-label={brand}>
-      <img src="/mark.svg" alt="" width="51" height="54" />
-      <span>
-        {brand}
-        <small>Valuers · Consultants · Engineers</small>
-      </span>
+      <img src="/nakarjun-logo.jpg" alt={brand} width="1600" height="452" />
     </a>
   );
 }
